@@ -1,0 +1,862 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Best Google Ads Agency in Pune | ClinchSoft</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #12615f;
+    --primary-dark: #0c4d4c;
+    --primary-light: #e8f5f2;
+    --navy: #153b48;
+    --green: #27a18a;
+    --text: #53666c;
+    --heading: #183d46;
+    --light: #f5f9f8;
+    --border: #e5eeeb;
+    --shadow: 0 15px 40px rgba(20,64,66,.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+    background: #fff;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--heading);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    padding: 17px 8%;
+    background: rgba(255,255,255,.96);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 20px rgba(0,0,0,.05);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.home-btn {
+    padding: 10px 25px;
+    border: 1.5px solid var(--primary);
+    color: var(--primary);
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.home-btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 420px;
+    padding: 90px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(39,161,138,.16), transparent 28%),
+        radial-gradient(circle at 90% 80%, rgba(18,97,95,.13), transparent 30%),
+        linear-gradient(135deg,#e8f5f2,#f8fbfa);
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(18,97,95,.12);
+    border-radius: 50%;
+}
+
+.hero::before {
+    width: 280px;
+    height: 280px;
+    top: -150px;
+    right: 8%;
+}
+
+.hero::after {
+    width: 200px;
+    height: 200px;
+    bottom: -120px;
+    left: 8%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    animation: heroFade 1s ease both;
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 7px 18px;
+    background: white;
+    color: var(--green);
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 800;
+    line-height: 1.18;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 700px;
+    margin: auto;
+    color: var(--text);
+}
+
+.hero-line {
+    width: 75px;
+    height: 4px;
+    background: var(--green);
+    border-radius: 10px;
+    margin: 25px auto 0;
+}
+
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 90px 8%;
+    position: relative;
+    opacity: 0;
+    transform: translateY(45px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section:nth-of-type(even) {
+    background: var(--light);
+}
+
+.section-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.section.reverse .section-inner {
+    grid-template-columns: 1.1fr 1fr;
+}
+
+.section.reverse .image-wrap {
+    order: 2;
+}
+
+.section.reverse .content {
+    order: 1;
+}
+
+
+/* SINGLE IMAGE */
+
+.image-wrap {
+    position: relative;
+    padding: 12px;
+}
+
+.image-wrap::before {
+    content: "";
+    position: absolute;
+    width: 75%;
+    height: 75%;
+    bottom: 0;
+    left: 0;
+    background: var(--primary-light);
+    border-radius: 25px;
+    z-index: 0;
+}
+
+.image-wrap img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    box-shadow: var(--shadow);
+    transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.image-wrap:hover img {
+    transform: translateY(-7px) scale(1.015);
+    box-shadow: 0 22px 45px rgba(20,64,66,.16);
+}
+
+
+/* POINT 4 - TWO VERTICAL IMAGES */
+
+.image-wrap.vertical-images {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.image-wrap.vertical-images::before {
+    height: 90%;
+}
+
+.image-wrap.vertical-images img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.image-wrap.vertical-images img:hover {
+    transform: translateY(-5px) scale(1.015);
+}
+
+
+/* CONTENT */
+
+.section-tag {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.content h2 {
+    font-size: clamp(27px, 3vw, 37px);
+    line-height: 1.3;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.content h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--green);
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.content p {
+    font-size: 15.5px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+    text-align: justify;
+}
+
+.content ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.content li {
+    position: relative;
+    padding-left: 29px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.content li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    background: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.content strong {
+    color: var(--heading);
+    font-weight: 800;
+}
+
+.content a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.content a:hover {
+    color: var(--green);
+}
+
+
+/* CTA */
+
+.cta {
+    padding: 85px 8%;
+    text-align: center;
+    color: white;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(39,161,138,.25), transparent 30%),
+        linear-gradient(120deg, #153b48, #12615f);
+}
+
+.cta h2 {
+    color: white;
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #e0efeb;
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: white;
+    color: var(--primary);
+    padding: 13px 32px;
+    border-radius: 35px;
+    font-weight: 800;
+    transition: .3s ease;
+}
+
+.cta-btn:hover {
+    background: var(--green);
+    color: white;
+    transform: translateY(-4px);
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #102f38;
+    text-align: center;
+    padding: 22px 15px;
+    color: #d5e6e1;
+    font-size: 14px;
+}
+
+
+/* ANIMATION */
+
+@keyframes heroFade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* TABLET */
+
+@media(max-width: 950px) {
+    .section {
+        padding: 70px 6%;
+    }
+
+    .section-inner,
+    .section.reverse .section-inner {
+        gap: 35px;
+    }
+
+    .image-wrap img {
+        height: 320px;
+    }
+
+    .image-wrap.vertical-images img {
+        height: 220px;
+    }
+
+    .content p,
+    .content li {
+        font-size: 14.5px;
+    }
+}
+
+
+/* MOBILE */
+
+@media(max-width: 680px) {
+    .header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .home-btn {
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 330px;
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-inner,
+    .section.reverse .section-inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .section.reverse .image-wrap,
+    .section.reverse .content {
+        order: initial;
+    }
+
+    .image-wrap {
+        padding: 8px;
+    }
+
+    .image-wrap img {
+        height: 260px;
+        border-radius: 16px;
+    }
+
+    .image-wrap.vertical-images {
+        gap: 18px;
+    }
+
+    .image-wrap.vertical-images img {
+        height: 230px;
+    }
+
+    .content h2 {
+        font-size: 27px;
+    }
+
+    .content p {
+        font-size: 14.5px;
+        text-align: left;
+    }
+
+    .content li {
+        font-size: 14px;
+    }
+
+    .cta {
+        padding: 60px 6%;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media(max-width: 380px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .content h2 {
+        font-size: 24px;
+    }
+
+    .image-wrap img {
+        height: 220px;
+    }
+
+    .image-wrap.vertical-images img {
+        height: 200px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <a href="index.html" class="logo">Clinch<span>Soft</span></a>
+    <a href="index.html" class="home-btn">Home</a>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-label">SMART ADVERTISING • BETTER RESULTS</span>
+
+        <h1>Best Google Ads <span>Agency in Pune</span></h1>
+
+        <p>
+            Reach the Right Audience, Generate Quality Leads
+            and Grow Your Business with ClinchSoft.
+        </p>
+
+        <div class="hero-line"></div>
+    </div>
+</section>
+
+
+<!-- SECTION 1 -->
+<section class="section">
+    <div class="section-inner">
+
+        <!-- <div class="image-wrap"> -->
+            <!-- <img src="images/google-ads-main.jpg" -->
+                 <!-- alt="Best Google Ads Agency in Pune"> -->
+        </div>
+
+        <div class="content">
+            <span class="section-tag">01 / GOOGLE ADS AGENCY</span>
+
+            <h2>Best Google Ads Agency in Pune</h2>
+
+            <p>
+                The best Google Ads agency in Pune, ClinchSoft, can help your online business expand and achieve its full potential. The greatest Google AdWords marketing services are provided by us, the leading Google Ads management firm in Pune. If you use our Google Ads services, we will quickly market and grow your company. Results assured.
+            </p>
+
+            <p>
+                Any digital platform chooses to strengthen its business process, speed up operations, target the correct audience at the right moment, and assure flawlessness up until the delivery of items, despite the fact that there are numerous ways and trends. Google Ads are a well-known method of reaching out to your target market and informing them of the distinctiveness and best uses of your brand. Like ClinchSoft, an expert Google Ads Specialist in Pune could benefit your business in ways you can't even imagine!
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECTION 2 -->
+<section class="section reverse">
+    <div class="section-inner">
+
+        <div class="image-wrap">
+            <img src="images/google ads2.jpg"
+                 alt="What is Google Ads">
+        </div>
+
+        <div class="content">
+            <span class="section-tag">02 / INTRODUCTION</span>
+
+            <h2>What is Google Ad?</h2>
+
+            <p>
+                Google Ads also known as Google AdWords is an online advertising platform developed by Google. It allows businesses and advertisers to create and display ads on Google's search engine results pages, as well as on other websites and mobile apps that are part of Google's ad network. This advertising network includes millions of websites and apps where ads can be displayed, making it one of the most extensive and influential advertising platforms in the digital marketing industry.
+            </p>
+
+            <p>
+                The pay-per-click (PPC) mechanism used by Google Ads ensures that advertisers only pay when a user clicks on their advertisement. It also offers a variety of ad formats, targeting options, and customization features to suit different marketing objectives and budgets. Google Ads Management CompanyAdvertisers can target specific keywords related to their products or services, specific geographic locations, demographics, interests, and more to ensure their ads reach the most relevant audience.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECTION 3 -->
+<section class="section">
+    <div class="section-inner">
+
+        <div class="image-wrap">
+            <img src="images/google-ads3.jpg"
+                 alt="Google Ads Campaign Types">
+        </div>
+
+        <div class="content">
+            <span class="section-tag">03 / CAMPAIGN TYPES</span>
+
+            <h2>Several Google Ads Campaign Types!</h2>
+
+            <ul>
+                <li>
+                    <strong>Search Campaigns:</strong>
+                    These are the most traditional and widely used type of Google Ads. They display text ads on Google's search engine results pages (SERPs) when users search for specific keywords related to your products or services. This technique is similar to
+                    <a href="https://www.clinchsoft.com/best-seo-company-pcmc-pune.html">search engine optimization (SEO)</a>,
+                    as both target users are searching for relevant keywords related to your offerings.
+                </li>
+
+                <li>
+                    <strong>Display Campaigns:</strong>
+                    Display campaigns show visual ads, such as images, banners, and interactive media, across a vast network of partner websites and apps that are part of Google's Display Network.
+                </li>
+
+                <li>
+                    <strong>Video Campaigns:</strong>
+                    Video campaigns enable advertisers to display video ads on YouTube and across the Google Display Network.
+                </li>
+
+                <li>
+                    <strong>Shopping campaigns:</strong>
+                    These campaigns are created especially for e-commerce companies. They allow retailers to showcase their product listings directly within the search results with images, prices, and other relevant details.
+                </li>
+
+                <li>
+                    <strong>App Campaigns:</strong>
+                    App campaigns help promote mobile apps on various Google platforms, including the Google Search Network, Google Play Store, YouTube, and the Google Display Network.
+                </li>
+
+                <li>
+                    <strong>Local Campaigns:</strong>
+                    Local campaigns help drive foot traffic to physical store locations. Advertisers can showcase store locations, business information, and promotional offers to nearby customers when they search for related products or services.
+                </li>
+            </ul>
+
+            <p>
+                Each type of Google Ads campaign serves a unique purpose and allows advertisers to tailor their marketing efforts to specific goals and audiences. Depending on your business objectives, you can choose the most suitable campaign type to maximize the impact of your advertising efforts.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECTION 4 - TWO VERTICAL IMAGES -->
+<section class="section reverse">
+    <div class="section-inner">
+
+        <div class="image-wrap vertical-images">
+
+            <img src="images/ads-helps-4.jpg"
+                 alt="Google Ads Business Benefits">
+
+            <img src="images/why-choose-ads5.jpg"
+                 alt="Google Ads Marketing Growth">
+
+        </div>
+
+        <div class="content">
+            <span class="section-tag">04 / BUSINESS GROWTH</span>
+
+            <h2>How google ads helps to your business?</h2>
+
+            <ul>
+                <li>
+                    <strong>Increased Visibility:</strong>
+                    Google Ads allows your business to appear at the top of Google's search results when users search for keywords related to your products or services. This increased visibility can help you reach a larger audience and attract potential customers actively looking for what you offer.
+                </li>
+
+                <li>
+                    <strong>Targeted Advertising:</strong>
+                    You may target particular keywords, demographics, regions, and interests using Google Ads. This precision targeting ensures that your ads are shown to the right people at the right time, increasing the chances of generating quality leads and conversions.
+                </li>
+
+                <li>
+                    <strong>Cost Control:</strong>
+                    Google Ads operates on a pay-per-click (PPC) model, meaning you only pay when someone clicks on your ad. This allows you to set a budget that suits your business's financial capabilities, and you can adjust it at any time based on the performance of your campaigns.
+                </li>
+
+                <li>
+                    <strong>Measurable Results:</strong>
+                    Google Ads provides detailed performance metrics, allowing you to track the effectiveness of your ad campaigns. You can see how many people viewed your ads, how many clicked on them, and even how many converted into customers. This data enables you to make informed decisions and optimize your campaigns for better results.
+                </li>
+
+                <li>
+                    <strong>Quick Results:</strong>
+                    Unlike some other marketing channels, Google Ads can start driving traffic and potential customers to your website almost immediately after launching a campaign. This speed is especially useful for businesses looking for quick results or running time-sensitive promotions.
+                </li>
+
+                <li>
+                    <strong>Brand Awareness:</strong>
+                    Even if users don't click on your ads, Google Ads can still contribute to brand awareness. People often see your ads even if they don't click, and this exposure can lead to them remembering your brand when they need your products or services in the future.
+                </li>
+
+                <li>
+                    <strong>Flexibility and Customization:</strong>
+                    Google Ads offers various ad formats, including text ads, display ads, video ads, shopping ads, and more. You can choose the format that aligns best with your marketing goals and create compelling, customized ad content to engage your audience effectively.
+                </li>
+
+                <li>
+                    <strong>Competitive Advantage:</strong>
+                    Google Ads can help you stay competitive in your industry. If your competitors are already using Google Ads, not having a presence on the platform could put you at a disadvantage.
+                </li>
+
+                <li>
+                    <strong>Reach Mobile Users:</strong>
+                    With the increasing use of mobile devices, Google Ads enables you to target users on smartphones and tablets, allowing you to tap into the growing mobile market.
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECTION 5 -->
+<section class="section">
+    <div class="section-inner">
+
+        <div class="image-wrap">
+            <img src="images/why-choose-ads5.jpg"
+                 alt="Why Choose ClinchSoft for Google Ads">
+        </div>
+
+        <div class="content">
+            <span class="section-tag">05 / WHY CLINCHSOFT</span>
+
+            <h2>Why choose ClinchSoft for Google Ads Service?</h2>
+
+            <ul>
+                <li>
+                    <strong>Expertise and Experience:</strong>
+                    A reputable Google Ads service provider will have a team of experts with extensive experience in managing Google Ads campaigns.
+                </li>
+
+                <li>
+                    <strong>Time Savings:</strong>
+                    Outsourcing your Google Ads management to a specialized service provider frees up your time and resources.
+                </li>
+
+                <li>
+                    <strong>Targeted Advertising:</strong>
+                    A skilled Google Ads service provider can refine your targeting parameters to reach your ideal customers.
+                </li>
+
+                <li>
+                    <strong>Budget Optimization:</strong>
+                    With expertise in managing budgets effectively, a Google Ads service provider can make sure your advertising spend is allocated to the most productive campaigns and keywords. This helps prevent wasteful spending and maximizes the impact of your ad budget.
+                </li>
+            </ul>
+
+            <p>
+                The top Google Ads agency in Pune, ClinchSoft, is just a call away to handle all of your company's needs while achieving long-term objectives. We are the ones you select to give your company wings. Contact us right away to experience the premium Google Ads Service in Pune.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Ready to Grow Your Business with Google Ads?</h2>
+
+    <p>
+        Reach the right audience and make your brand stand out with ClinchSoft.
+    </p>
+
+    <a href="contact-page.html" class="cta-btn">Contact Us Today</a>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    © 2026 ClinchSoft. All Rights Reserved.
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const sections = document.querySelectorAll(".section");
+
+    const observer = new IntersectionObserver(function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.10
+    });
+
+    sections.forEach(function(section) {
+        observer.observe(section);
+    });
+
+});
+</script>
+
+</body>
+</html>

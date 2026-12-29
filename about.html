@@ -1,0 +1,1795 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | ClinchSoft</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+/* =========================================
+   CLINCHSOFT ABOUT PAGE - PREMIUM DESIGN
+========================================= */
+
+:root {
+    --primary: #12615f;
+    --primary-dark: #0c4d4c;
+    --primary-light: #e8f5f2;
+    --navy: #153b48;
+    --green: #27a18a;
+    --orange: #f28b35;
+    --text: #53666c;
+    --heading: #183d46;
+    --light: #f5f9f8;
+    --white: #ffffff;
+    --border: #e5eeeb;
+    --shadow: 0 15px 40px rgba(20,64,66,.09);
+    --transition: .4s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: auto;
+}
+
+.section-padding {
+    padding: 105px 0;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 25px rgba(20,64,66,.07);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    width: 165px;
+    height: auto;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--heading);
+    font-size: 14px;
+    font-weight: 700;
+    position: relative;
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    height: 2px;
+    width: 0;
+    background: var(--green);
+    transition: var(--transition);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.header-btn {
+    background: var(--primary);
+    color: var(--white);
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.header-btn:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+.header-btn i {
+    margin-left: 7px;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: var(--primary);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.page-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 5%;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(120deg, rgba(12,77,76,.95), rgba(21,59,72,.93)),
+        url('images/about-banner.jpg') center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(39,161,138,.25), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(39,161,138,.18), transparent 35%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.hero-small-title {
+    color: #8be2ca;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--white);
+    font-size: clamp(43px, 6vw, 66px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    color: #70d6b9;
+}
+
+.hero-content p {
+    color: rgba(255,255,255,.85);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.breadcrumb a {
+    color: #8be2ca;
+}
+
+.breadcrumb i {
+    font-size: 10px;
+}
+
+/* =========================================
+   COMMON HEADING & BUTTON
+========================================= */
+
+.section-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+    color: var(--heading);
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px, 4vw, 45px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.section-heading h2 span {
+    color: var(--primary);
+}
+
+.heading-line {
+    width: 65px;
+    height: 4px;
+    background: var(--green);
+    border-radius: 10px;
+    margin: 20px auto 0;
+}
+
+.main-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 27px;
+    background: var(--primary);
+    color: var(--white);
+    border: 2px solid var(--primary);
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.main-btn:hover {
+    background: var(--navy);
+    border-color: var(--navy);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(18,97,95,.2);
+}
+
+/* =========================================
+   BEST DIGITAL MARKETING COMPANY
+========================================= */
+
+.digital-about {
+    background: var(--white);
+}
+
+.digital-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.digital-image {
+    position: relative;
+    padding: 0 0 18px 18px;
+}
+
+.digital-image img {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    transition: transform .7s ease;
+}
+
+.digital-image:hover img {
+    transform: scale(1.025);
+}
+
+.image-accent {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 75%;
+    height: 75%;
+    border-radius: 18px;
+    background: var(--primary-light);
+}
+
+.digital-content h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--heading);
+    font-size: clamp(30px, 3.5vw, 43px);
+    line-height: 1.25;
+    font-weight: 800;
+    margin-bottom: 23px;
+}
+
+.digital-content p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 19px;
+    font-weight: 600;
+}
+
+.digital-content .main-btn {
+    margin-top: 10px;
+}
+
+/* =========================================
+   VISION & MISSION
+========================================= */
+
+.purpose-section {
+    padding: 100px 0;
+    text-align: center;
+    overflow: hidden;
+}
+
+.vision-section {
+    background: linear-gradient(180deg, #f5faf8, #edf6f3);
+}
+
+.mission-section {
+    background: var(--white);
+}
+
+.purpose-content {
+    max-width: 920px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.purpose-image {
+    width: 100%;
+    max-width: 760px;
+    height: 370px;
+    overflow: hidden;
+    border-radius: 20px;
+    margin-bottom: 35px;
+    box-shadow: var(--shadow);
+    position: relative;
+}
+
+.purpose-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .8s ease;
+}
+
+.purpose-image:hover img {
+    transform: scale(1.06);
+}
+
+.purpose-text {
+    max-width: 850px;
+    margin: auto;
+}
+
+.purpose-text h3 {
+    color: var(--heading);
+    font-family: 'Manrope', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.purpose-text p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 2;
+    font-weight: 600;
+}
+
+/* =========================================
+   COLLABORATIVE APPROACH
+========================================= */
+
+.collaboration-section {
+    padding: 105px 0;
+    background: var(--light);
+    text-align: center;
+}
+
+.collaboration-section .section-heading {
+    max-width: 900px;
+}
+
+.collaboration-content {
+    max-width: 950px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.collaboration-image {
+    width: 100%;
+    max-width: 760px;
+    height: 360px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 35px;
+    box-shadow: var(--shadow);
+}
+
+.collaboration-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .8s ease;
+}
+
+.collaboration-image:hover img {
+    transform: scale(1.06);
+}
+
+.collaboration-text {
+    width: 100%;
+    max-width: 800px;
+}
+
+.collaboration-text p {
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.approach-list {
+    list-style: none;
+    max-width: 650px;
+    margin: auto;
+    text-align: left;
+}
+
+.approach-list li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px 0;
+    border-bottom: 1px solid #dce9e5;
+    color: var(--heading);
+    font-size: 15px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.approach-list li:hover {
+    color: var(--primary);
+    padding-left: 10px;
+}
+
+.list-number {
+    color: var(--green);
+    font-family: 'Manrope', sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    min-width: 35px;
+}
+
+/* =========================================
+   WHAT MAKES US APART
+========================================= */
+
+.apart-section {
+    padding: 110px 0;
+    background: var(--white);
+}
+
+.apart-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.apart-content h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--heading);
+    font-size: clamp(32px, 4vw, 45px);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 23px;
+}
+
+.apart-content h2 span {
+    color: var(--primary);
+}
+
+.apart-content p {
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 2;
+}
+
+.apart-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.apart-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.apart-image:hover img {
+    transform: scale(1.06);
+}
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.stats-section {
+    padding: 75px 0;
+    background: linear-gradient(115deg, var(--primary-dark), var(--navy));
+    overflow: hidden;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 15px 10px;
+    transition: transform .4s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-8px);
+}
+
+.stat-icon {
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.stat-icon img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.stat-icon i {
+    color: #70d6b9;
+    font-size: 42px;
+}
+
+.stat-item h2 {
+    color: #70d6b9;
+    font-family: 'Manrope', sans-serif;
+    font-size: 43px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.stat-item h4 {
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* =========================================
+   CONTACT CTA
+========================================= */
+
+.contact-cta {
+    padding: 100px 0;
+    background: linear-gradient(180deg, #f4faf8, #ffffff);
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.cta-content h2 {
+    color: var(--heading);
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.cta-content h2 span {
+    color: var(--primary);
+}
+
+.cta-content p {
+    color: var(--text);
+    font-size: 16px;
+    margin-bottom: 28px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: #102f39;
+    color: rgba(255,255,255,.75);
+    padding: 65px 0 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 60px;
+}
+
+.footer-brand img {
+    width: 165px;
+    margin-bottom: 20px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links h3 {
+    color: var(--white);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: rgba(255,255,255,.72);
+    font-size: 14px;
+    transition: var(--transition);
+}
+
+.footer-links a:hover {
+    color: #70d6b9;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    width: 90%;
+    max-width: 1200px;
+    margin: 45px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+}
+
+/* =========================================
+   BACK TO TOP
+========================================= */
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 47px;
+    height: 47px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 8px 22px rgba(18,97,95,.25);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: var(--transition);
+}
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#backToTop:hover {
+    background: var(--navy);
+}
+
+/* =========================================
+   SCROLL ANIMATIONS
+========================================= */
+
+.reveal,
+.reveal-left,
+.reveal-right,
+.reveal-zoom {
+    opacity: 0;
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal {
+    transform: translateY(35px);
+}
+
+.reveal-left {
+    transform: translateX(-45px);
+}
+
+.reveal-right {
+    transform: translateX(45px);
+}
+
+.reveal-zoom {
+    transform: scale(.92);
+}
+
+.reveal.visible,
+.reveal-left.visible,
+.reveal-right.visible,
+.reveal-zoom.visible {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .digital-grid,
+    .apart-grid {
+        gap: 40px;
+    }
+
+    .digital-image img {
+        height: 450px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 35px;
+    }
+
+    .footer-content {
+        gap: 35px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .logo {
+        width: 140px;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .header-btn {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 12px 5% 22px;
+        background: var(--white);
+        box-shadow: 0 15px 25px rgba(20,64,66,.1);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    .page-hero {
+        min-height: 330px;
+    }
+
+    .digital-grid,
+    .apart-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .digital-image img {
+        height: 350px;
+    }
+
+    .digital-content h2,
+    .apart-content h2 {
+        font-size: 34px;
+    }
+
+    .purpose-section,
+    .collaboration-section {
+        padding: 75px 0;
+    }
+
+    .purpose-image,
+    .collaboration-image {
+        height: 290px;
+    }
+
+    .purpose-text h3 {
+        font-size: 27px;
+    }
+
+    .apart-image img {
+        height: 330px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .page-hero {
+        min-height: 300px;
+        padding: 60px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .digital-image {
+        padding-left: 10px;
+        padding-bottom: 10px;
+    }
+
+    .digital-image img {
+        height: 260px;
+    }
+
+    .digital-content h2,
+    .apart-content h2 {
+        font-size: 29px;
+    }
+
+    .digital-content p,
+    .apart-content p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .purpose-section,
+    .collaboration-section {
+        padding: 60px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .purpose-image,
+    .collaboration-image {
+        height: 230px;
+        border-radius: 14px;
+        margin-bottom: 25px;
+    }
+
+    .purpose-text h3 {
+        font-size: 25px;
+    }
+
+    .purpose-text p,
+    .collaboration-text p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .approach-list li {
+        font-size: 13px;
+        gap: 12px;
+        padding: 15px 0;
+    }
+
+    .list-number {
+        font-size: 15px;
+        min-width: 28px;
+    }
+
+    .apart-section {
+        padding: 65px 0;
+    }
+
+    .apart-image img {
+        height: 260px;
+    }
+
+    .stats-section {
+        padding: 50px 0;
+    }
+
+    .stats-grid {
+        gap: 25px 10px;
+    }
+
+    .stat-item h2 {
+        font-size: 34px;
+    }
+
+    .stat-item h4 {
+        font-size: 12px;
+    }
+
+    .stat-icon img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .stat-icon i {
+        font-size: 35px;
+    }
+
+    .contact-cta {
+        padding: 65px 0;
+    }
+
+    .cta-content h2 {
+        font-size: 29px;
+    }
+
+    .cta-content p {
+        font-size: 14px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    #backToTop {
+        right: 15px;
+        bottom: 15px;
+        width: 42px;
+        height: 42px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =====================================
+     HEADER
+===================================== -->
+
+<header class="header" id="header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo-link">
+            <img src="images/logo.png" alt="ClinchSoft Logo" class="logo">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html" class="active">About Us</a></li>
+
+            <li><a href="index.html#services-section">Services</a></li>
+
+            <li><a href="index.html#case-study-section">Case Study</a></li>
+
+            <li><a href="index.html#blog-section">Blog</a></li>
+
+            <li><a href="index.html#contact-section">Contact Us</a></li>
+
+        </ul>
+
+        <a href="index.html#contact-section" class="header-btn">
+            Get Quote <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<section class="page-hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content reveal">
+
+        <span class="hero-small-title">WELCOME TO CLINCHSOFT</span>
+
+        <h1>About <span>Us</span></h1>
+
+        <p>
+            Discover Our Journey, Our Vision and Our Commitment to Digital Excellence.
+        </p>
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <span>About Us</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     DIGITAL MARKETING ABOUT
+===================================== -->
+
+<section class="digital-about section-padding">
+
+    <div class="container digital-grid">
+
+        <div class="digital-image reveal-left">
+
+            <img src="images/home-about-us.jpg"
+                 alt="Digital Marketing Services">
+
+            <div class="image-accent"></div>
+
+        </div>
+
+        <div class="digital-content reveal-right">
+
+            <span class="section-label">ABOUT CLINCHSOFT</span>
+
+            <h2>Best Digital Marketing Company in Pune</h2>
+
+            <p>
+                <strong>At ClinchSoft, we understand the importance of strategic digital marketing in today's competitive landscape. That's why we offer a wide range of services tailored to meet the unique needs of brands and services. Our skilled team of professionals works closely with you to gain a thorough understanding of your business goals. By collaborating with you, we can develop customized digital marketing strategies that are designed to deliver tangible results.</strong>
+            </p>
+
+            <p>
+                <strong>ClinchSoft can give you affordable and best quality digital marketing services meeting your ever-growing business desires and needs. In Pune, India, we are the top social media marketing business and best SEO services provider. We offer services including web design and development, branding portfolio, logo and banner design, brochure and flyer design, search engine optimization (SEO), Google Ad words, Facebook promotion, YouTube marketing, and social media marketing, Local Business Marketing, 360 o Digital Marketing, Lead Development, Search Engine Marketing, Graphics Designing, Software Development. Our vision directs all area of our business by defining what we must do to continue attaining quality, sustainable growth.</strong>
+            </p>
+
+            <!-- <a href="index.html#contact-section" class="main-btn"> -->
+                <!-- Let's Work Together -->
+                <!-- <i class="fas fa-arrow-right"></i> -->
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     OUR VISION
+===================================== -->
+
+<section class="purpose-section vision-section">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-label">OUR PURPOSE</span>
+
+            <h2>Our <span>Vision</span></h2>
+
+            <div class="heading-line"></div>
+
+        </div>
+
+        <div class="purpose-content">
+
+            <div class="purpose-image reveal-zoom">
+
+                <img src="images/our-vision.jpg" alt="Our Vision">
+
+            </div>
+
+            <div class="purpose-text reveal">
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    <strong>Through Innovation, Quality Growth, and Client-Centric Focus, We Are Building A Sustainable Future. Our vision serves as a comprehensive framework that guides every aspect of our business. It outlines the direction we strive to take and provides clarity on what we need to accomplish to achieve sustainable, quality growth. Our vision is driven by a commitment to innovation, excellence, and a client-centric approach.</strong>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     OUR MISSION
+===================================== -->
+
+<section class="purpose-section mission-section">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-label">WHAT DRIVES US</span>
+
+            <h2>Our <span>Mission</span></h2>
+
+            <div class="heading-line"></div>
+
+        </div>
+
+        <div class="purpose-content">
+
+            <div class="purpose-image reveal-zoom">
+
+                <img src="images/our-mission.jpg" alt="Our Mission">
+
+            </div>
+
+            <div class="purpose-text reveal">
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    <strong>Nurturing businesses with a long-term vision and a strong foundation of unwavering core values. At Clinchsoft, our mission serves as the foundation for everything we do. It encapsulates our enduring purpose and acts as a compass, guiding our actions and decisions. Our mission is more than just a statement; it represents our commitment to empowering businesses and driving their success.</strong>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     COLLABORATIVE APPROACH
+===================================== -->
+
+<section class="collaboration-section">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-label">HOW WE WORK</span>
+
+            <h2>Our Collaborative Approach to Successful Digital Marketing Endeavors</h2>
+
+            <div class="heading-line"></div>
+
+        </div>
+
+        <div class="collaboration-content">
+
+            <div class="collaboration-image reveal-zoom">
+
+                <img src="images/collaborative-clinchspft.jpg"
+                     alt="Our Collaborative Approach">
+
+            </div>
+
+            <div class="collaboration-text reveal">
+
+                <p>
+                    <strong>Our collaborative approach fosters a strong partnership, where we work together to achieve digital marketing success and drive the growth of your business.</strong>
+                </p>
+
+                <ul class="approach-list">
+
+                    <li>
+                        <span class="list-number">01</span>
+                        <span><strong>Discovery and Understanding</strong></span>
+                    </li>
+
+                    <li>
+                        <span class="list-number">02</span>
+                        <span><strong>Strategic Planning</strong></span>
+                    </li>
+
+                    <li>
+                        <span class="list-number">03</span>
+                        <span><strong>Execution and Implementation</strong></span>
+                    </li>
+
+                    <li>
+                        <span class="list-number">04</span>
+                        <span><strong>Continuous Monitoring and Optimization</strong></span>
+                    </li>
+
+                    <li>
+                        <span class="list-number">05</span>
+                        <span><strong>Feedback and Iteration</strong></span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     WHAT MAKES US APART
+===================================== -->
+
+<section class="apart-section">
+
+    <div class="container apart-grid">
+
+        <div class="apart-content reveal-left">
+
+            <span class="section-label">WHY CHOOSE US</span>
+
+            <h2>What Makes Us <span>Apart from Others?</span></h2>
+
+            <p>
+                <strong>ClinchSoft stands out from the competition as the leading digital marketing company in Pune,We have Dedicated SEO Specialists, Effective and Easy Solutions, Support for All Business Sizes, Personalized and Engaging Support. Choose ClinchSoft, the best SEO company in Pune, and experience the difference of having a dedicated SEO specialist, personalized support, and effective solutions that enhance your online presence. Leave your SEO worries behind and trust our team to boost your Google rankings and attract more visitors to your website.</strong>
+            </p>
+
+        </div>
+
+        <div class="apart-image reveal-right">
+
+            <img src="images/what-makes-clinchsoft.jpg"
+                 alt="What Makes ClinchSoft Different">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     STATISTICS
+===================================== -->
+
+<section class="stats-section">
+
+    <div class="container stats-grid">
+
+        <div class="stat-item reveal">
+
+            <div class="stat-icon">
+                <img src="https://www.clinchsoft.com/assets/img/icons/13.png"
+                     alt="Happy Clients Icon">
+            </div>
+
+            <h2 class="counter" data-target="350">0</h2>
+
+            <h4>Happy Clients</h4>
+
+        </div>
+
+        <div class="stat-item reveal">
+
+            <div class="stat-icon">
+                <img src="https://www.clinchsoft.com/assets/img/icons/14.png"
+                     alt="Project Complete Icon">
+            </div>
+
+            <h2 class="counter" data-target="180">0</h2>
+
+            <h4>Project Complete</h4>
+
+        </div>
+
+        <div class="stat-item reveal">
+
+            <div class="stat-icon">
+                <img src="https://www.clinchsoft.com/assets/img/icons/15.png"
+                     alt="Years of Services Icon">
+            </div>
+
+            <h2 class="counter" data-target="11">0</h2>
+
+            <h4>Years of Services</h4>
+
+        </div>
+
+        <div class="stat-item reveal">
+
+            <div class="stat-icon">
+                <i class="fas fa-trophy"></i>
+            </div>
+
+            <h2 class="counter" data-target="120">0</h2>
+
+            <h4>Awards Winning</h4>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CONTACT CTA
+===================================== -->
+
+<section class="contact-cta">
+
+    <div class="container cta-content reveal">
+
+        <span class="section-label">LET'S GROW TOGETHER</span>
+
+        <h2>Ready to Grow Your Business with <span>ClinchSoft?</span></h2>
+
+        <p>
+            Let's work together and take your business to the next level.
+        </p>
+
+        <a href="contact-page.html" class="main-btn">
+            Contact Us
+            <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div class="footer-brand">
+
+            <img src="images/logo.png" alt="ClinchSoft Logo">
+
+            <p>
+                Transforming Brands in the Digital Era.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="index.html#services-section">Services</a>
+            <a href="index.html#contact-section">Contact Us</a>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Our Services</h3>
+
+            <a href="index.html#services-section">Web Development</a>
+            <a href="index.html#services-section">SEO</a>
+            <a href="index.html#services-section">Digital Marketing</a>
+            <a href="index.html#services-section">Social Media Marketing</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 ClinchSoft. All Rights Reserved.</p>
+
+    </div>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script>
+
+/* MOBILE MENU */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+if (menuToggle && navLinks) {
+
+    menuToggle.addEventListener("click", function () {
+
+        navLinks.classList.toggle("active");
+
+        const icon = menuToggle.querySelector("i");
+
+        if (navLinks.classList.contains("active")) {
+            icon.classList.remove("fa-bars");
+            icon.classList.add("fa-xmark");
+        } else {
+            icon.classList.remove("fa-xmark");
+            icon.classList.add("fa-bars");
+        }
+
+    });
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navLinks.classList.remove("active");
+
+            const icon = menuToggle.querySelector("i");
+
+            icon.classList.remove("fa-xmark");
+            icon.classList.add("fa-bars");
+
+        });
+
+    });
+
+}
+
+
+/* SCROLL REVEAL ANIMATION */
+
+const revealElements = document.querySelectorAll(
+    ".reveal, .reveal-left, .reveal-right, .reveal-zoom"
+);
+
+if ("IntersectionObserver" in window) {
+
+    const revealObserver = new IntersectionObserver(function (entries, observer) {
+
+        entries.forEach(function (entry) {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("visible");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    revealElements.forEach(function (element) {
+
+        revealObserver.observe(element);
+
+    });
+
+} else {
+
+    revealElements.forEach(function (element) {
+        element.classList.add("visible");
+    });
+
+}
+
+
+/* STATISTICS COUNTER */
+
+const counters = document.querySelectorAll(".counter");
+
+let counterStarted = false;
+
+function startCounters() {
+
+    if (counterStarted) return;
+
+    counterStarted = true;
+
+    counters.forEach(function (counter) {
+
+        const target = Number(counter.getAttribute("data-target"));
+
+        const duration = 1800;
+        const startTime = performance.now();
+
+        function updateCounter(currentTime) {
+
+            const progress = Math.min(
+                (currentTime - startTime) / duration,
+                1
+            );
+
+            const easedProgress = 1 - Math.pow(1 - progress, 3);
+
+            const currentValue = Math.floor(
+                easedProgress * target
+            );
+
+            counter.textContent = currentValue;
+
+            if (progress < 1) {
+
+                requestAnimationFrame(updateCounter);
+
+            } else {
+
+                counter.textContent = target;
+
+            }
+
+        }
+
+        requestAnimationFrame(updateCounter);
+
+    });
+
+}
+
+
+/* START COUNTERS WHEN STATS SECTION IS VISIBLE */
+
+const statsSection = document.querySelector(".stats-section");
+
+if (statsSection && "IntersectionObserver" in window) {
+
+    const statsObserver = new IntersectionObserver(function (entries) {
+
+        entries.forEach(function (entry) {
+
+            if (entry.isIntersecting) {
+
+                startCounters();
+
+                statsObserver.disconnect();
+
+            }
+
+        });
+
+    }, {
+        threshold: 0.3
+    });
+
+    statsObserver.observe(statsSection);
+
+} else if (statsSection) {
+
+    startCounters();
+
+}
+
+
+/* BACK TO TOP */
+
+const backToTop = document.getElementById("backToTop");
+
+if (backToTop) {
+
+    window.addEventListener("scroll", function () {
+
+        if (window.scrollY > 400) {
+
+            backToTop.classList.add("show");
+
+        } else {
+
+            backToTop.classList.remove("show");
+
+        }
+
+    });
+
+    backToTop.addEventListener("click", function () {
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    });
+
+}
+
+
+/* CLOSE MENU ON OUTSIDE CLICK */
+
+document.addEventListener("click", function (event) {
+
+    if (!menuToggle || !navLinks) return;
+
+    const clickedInsideMenu = navLinks.contains(event.target);
+    const clickedToggle = menuToggle.contains(event.target);
+
+    if (!clickedInsideMenu && !clickedToggle) {
+
+        navLinks.classList.remove("active");
+
+        const icon = menuToggle.querySelector("i");
+
+        if (icon) {
+            icon.classList.remove("fa-xmark");
+            icon.classList.add("fa-bars");
+        }
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,755 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lead Generation Company in Pune | ClinchSoft</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #12615f;
+    --primary-dark: #0c4d4c;
+    --primary-light: #e8f5f2;
+    --navy: #153b48;
+    --green: #27a18a;
+    --text: #53666c;
+    --heading: #183d46;
+    --light: #f5f9f8;
+    --border: #e5eeeb;
+    --shadow: 0 15px 40px rgba(20,64,66,.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+    background: #fff;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--heading);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    padding: 17px 8%;
+    background: rgba(255,255,255,.96);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 20px rgba(0,0,0,.05);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.home-btn {
+    padding: 10px 25px;
+    border: 1.5px solid var(--primary);
+    color: var(--primary);
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.home-btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 420px;
+    padding: 90px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(39,161,138,.16), transparent 28%),
+        radial-gradient(circle at 90% 80%, rgba(18,97,95,.13), transparent 30%),
+        linear-gradient(135deg,#e8f5f2,#f8fbfa);
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(18,97,95,.12);
+    border-radius: 50%;
+}
+
+.hero::before {
+    width: 280px;
+    height: 280px;
+    top: -150px;
+    right: 8%;
+}
+
+.hero::after {
+    width: 200px;
+    height: 200px;
+    bottom: -120px;
+    left: 8%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    animation: heroFade 1s ease both;
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 7px 18px;
+    background: white;
+    color: var(--green);
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 800;
+    line-height: 1.18;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 650px;
+    margin: auto;
+    color: var(--text);
+}
+
+.hero-line {
+    width: 75px;
+    height: 4px;
+    background: var(--green);
+    border-radius: 10px;
+    margin: 25px auto 0;
+}
+
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 90px 8%;
+    position: relative;
+    opacity: 0;
+    transform: translateY(45px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section:nth-of-type(even) {
+    background: var(--light);
+}
+
+.section-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.section.reverse .section-inner {
+    grid-template-columns: 1.1fr 1fr;
+}
+
+.section.reverse .image-wrap {
+    order: 2;
+}
+
+.section.reverse .content {
+    order: 1;
+}
+
+
+/* IMAGE */
+
+.image-wrap {
+    position: relative;
+    padding: 12px;
+}
+
+.image-wrap::before {
+    content: "";
+    position: absolute;
+    width: 75%;
+    height: 75%;
+    bottom: 0;
+    left: 0;
+    background: var(--primary-light);
+    border-radius: 25px;
+    z-index: 0;
+}
+
+.image-wrap img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    box-shadow: var(--shadow);
+    transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.image-wrap:hover img {
+    transform: translateY(-7px) scale(1.015);
+    box-shadow: 0 22px 45px rgba(20,64,66,.16);
+}
+
+
+/* CONTENT */
+
+.section-tag {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.content h2 {
+    font-size: clamp(27px, 3vw, 37px);
+    line-height: 1.3;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.content h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: var(--green);
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.content p {
+    font-size: 15.5px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+    text-align: justify;
+}
+
+.content ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.content li {
+    position: relative;
+    padding-left: 29px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.content li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    background: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.content strong {
+    color: var(--heading);
+    font-weight: 800;
+}
+
+.content a {
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.content a:hover {
+    color: var(--green);
+}
+
+
+/* CTA */
+
+.cta {
+    padding: 85px 8%;
+    text-align: center;
+    color: white;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(39,161,138,.25), transparent 30%),
+        linear-gradient(120deg, #153b48, #12615f);
+}
+
+.cta h2 {
+    color: white;
+    font-size: clamp(28px, 4vw, 40px);
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #e0efeb;
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: white;
+    color: var(--primary);
+    padding: 13px 32px;
+    border-radius: 35px;
+    font-weight: 800;
+    transition: .3s ease;
+}
+
+.cta-btn:hover {
+    background: var(--green);
+    color: white;
+    transform: translateY(-4px);
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #102f38;
+    text-align: center;
+    padding: 22px 15px;
+    color: #d5e6e1;
+    font-size: 14px;
+}
+
+
+/* ANIMATION */
+
+@keyframes heroFade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* TABLET */
+
+@media(max-width: 950px) {
+    .section {
+        padding: 70px 6%;
+    }
+
+    .section-inner,
+    .section.reverse .section-inner {
+        gap: 35px;
+    }
+
+    .image-wrap img {
+        height: 320px;
+    }
+
+    .content p,
+    .content li {
+        font-size: 14.5px;
+    }
+}
+
+
+/* MOBILE */
+
+@media(max-width: 680px) {
+    .header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .home-btn {
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 330px;
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-inner,
+    .section.reverse .section-inner {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .section.reverse .image-wrap,
+    .section.reverse .content {
+        order: initial;
+    }
+
+    .image-wrap {
+        padding: 8px;
+    }
+
+    .image-wrap img {
+        height: 260px;
+        border-radius: 16px;
+    }
+
+    .content h2 {
+        font-size: 27px;
+    }
+
+    .content p {
+        font-size: 14.5px;
+        text-align: left;
+    }
+
+    .content li {
+        font-size: 14px;
+    }
+
+    .cta {
+        padding: 60px 6%;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media(max-width: 380px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .content h2 {
+        font-size: 24px;
+    }
+
+    .image-wrap img {
+        height: 220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <a href="index.html" class="logo">Clinch<span>Soft</span></a>
+    <a href="index.html" class="home-btn">Home</a>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-label">SMART STRATEGY • QUALITY LEADS</span>
+
+        <h1>Lead Generation <span>Company</span></h1>
+
+        <p>
+            Generate Quality Leads. Build Strong Connections.
+            Grow Your Business with ClinchSoft.
+        </p>
+
+        <div class="hero-line"></div>
+    </div>
+</section>
+
+
+<!-- SECTION 1 -->
+<section class="section">
+    <div class="section-inner">
+
+        <div class="image-wrap">
+            <img src="images/lead-generation1.jpg"
+                 alt="Lead Generation">
+        </div>
+
+        <div class="content">
+            <span class="section-tag">01 / INTRODUCTION</span>
+
+            <h2>What is Lead Generation?</h2>
+
+            <p>
+                The process of locating and luring new clients or leads for a firm is referred to as lead generation. It involves various marketing and sales techniques aimed at capturing the interest of individuals who may have a genuine interest in a product or service. The goal of lead generation is to gather contact information or generate inquiries from these potential customers, enabling businesses to nurture and convert them into paying customers.You may quickly produce a large number of leads with the help of lead generating companies in Pune.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECTION 2 -->
+<section class="section reverse">
+    <div class="section-inner">
+
+        <div class="image-wrap">
+            <img src="images/why-need-lead-generation2.jpg"
+                 alt="Lead Generation Benefits">
+        </div>
+
+        <div class="content">
+            <span class="section-tag">02 / IMPORTANCE</span>
+
+            <h2>Why Do You Need Lead Generation?</h2>
+
+            <ul>
+                <li>Lead generation It helps expand the customer base and generate new business opportunities.</li>
+
+                <li>By generating qualified leads, businesses have a higher chance of converting those leads into paying customers</li>
+
+                <li>Targeted approach increases the effectiveness and efficiency of marketing campaigns</li>
+
+                <li>Through lead generation, businesses can initiate and nurture relationships with potential customers</li>
+            </ul>
+
+            <p>
+                Today's businesses are dependent on lead generating. It serves as the engine for your company. Lead creation helps in increasing conversion rates, allowing the business to make significant profits. However, as leading source of lead generating services in Pune, we are aware that only getting leads is insufficient. At Clinchsoft, quality is important.
+            </p>
+
+            <p>
+                ClinchSoft is recognized as one of the top lead generation company in Pune because of this. To enhance the quantity of qualified and focused leads they receive, we advise our clients to use lead generation. Our lead generation team creates a lead generating plan that is appropriate for your company and will generate quality leads for you.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECTION 3 -->
+<section class="section">
+    <div class="section-inner">
+
+        <div class="image-wrap">
+            <img src="images/why-choose-lead-generation3.jpg"
+                 alt="Lead Generation Agency">
+        </div>
+
+        <div class="content">
+            <span class="section-tag">03 / ADVANTAGES</span>
+
+            <h2>Why Should You Use a Lead Generation Agency?</h2>
+
+            <p>
+                A lead generation agency can provide numerous benefits and services to your company:
+            </p>
+
+            <ul>
+                <li><strong>Targeted Lead Generation:</strong> A lead generation agency has expertise in identifying and targeting the right audience for your products or services.</li>
+
+                <li><strong>Lead Qualification:</strong> A lead generation agency employ lead scoring methods and data analysis to determine the readiness of a lead to make a purchase, ensuring your sales team focuses on the most promising opportunities.</li>
+
+                <li><strong>Multichannel Marketing:</strong> A lead generation agency leverage various marketing channels such as social media, search engine optimization (SEO), content marketing, paid advertising, and more to reach your target audience and generate leads from different sources.</li>
+
+                <li><strong>Analytics and Reporting:</strong> A lead generation agency provides detailed analytics and reporting on the performance of your lead generation campaigns.</li>
+
+                <li><strong>Cost and Time Savings:</strong> Outsourcing lead generation to an agency saves your company time and resource.</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECTION 4 -->
+<section class="section reverse">
+    <div class="section-inner">
+
+        <div class="image-wrap">
+            <img src="images/how-lead-generation-work4.jpg"
+                 alt="How Lead Generation Works">
+        </div>
+
+        <div class="content">
+            <span class="section-tag">04 / PROCESS</span>
+
+            <h2>How Lead Generation Works?</h2>
+
+            <ul>
+                <li><strong>Identify Target Audience:</strong> Determine the specific group of individuals or businesses that are most likely to be interested in your products or services.</li>
+
+                <li><strong>Offer Value:</strong> Create a compelling offer or lead magnet that provides value to your target audience.</li>
+
+                <li><strong>Capture Contact Information:</strong> Design a landing page or opt-in form where visitors can provide their contact details in exchange for the offered value.</li>
+
+                <li><strong>Nurture and Convert:</strong> Once you have captured leads, Engage with your leads through email marketing, personalized content, and targeted campaigns to build relationships.</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SECTION 5 -->
+<section class="section">
+    <div class="section-inner">
+
+        <div class="image-wrap">
+            <img src="images/why-chooses-lead-generation5.jpg"
+                 alt="Why Choose ClinchSoft">
+        </div>
+
+        <div class="content">
+            <span class="section-tag">05 / WHY CLINCHSOFT</span>
+
+            <h2>Why Choose Us for Lead Generation?</h2>
+
+            <ul>
+                <li>
+                    We distinguish ourselves as the best
+                    <a href="https://www.clinchsoft.com/360-degree-digtial-marketing.html">
+                        360-degree digital marketing agency in PCMC, Pune,
+                    </a>
+                    that provides the top lead generation for your businesses with our goal-driven strategy. We employ the recognized performance metrics
+                </li>
+
+                <li>Our staff is committed, qualified, and certified. To guarantee YOUR business thrives, we constantly stay abreast of all changes and trends in our sector.</li>
+
+                <li>As one of the best lead generation companies in India, we make sure our clients experience complete transparency in order to foster fruitful relationships.</li>
+
+                <li>We have years of experience in lead generation across sectors as a lead generation firm in India. This enables us to offer your company the boost it requires.</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Ready to Grow Your Business?</h2>
+
+    <p>
+        Let's generate quality leads and take your business to the next level with ClinchSoft.
+    </p>
+
+    <a href="contact-page.html" class="cta-btn">Get In Touch</a>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    © 2026 ClinchSoft. All Rights Reserved.
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const sections = document.querySelectorAll(".section");
+
+    const observer = new IntersectionObserver(function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
+    });
+
+    sections.forEach(function(section) {
+        observer.observe(section);
+    });
+
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,913 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Get In Touch | ClinchSoft</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --primary: #12615f;
+    --primary-dark: #0c4d4c;
+    --green: #27a18a;
+    --navy: #153b48;
+    --heading: #183d46;
+    --text: #53666c;
+    --light: #f5f9f8;
+    --border: #e5eeeb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Manrope', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* NAVBAR */
+
+header {
+    width: 100%;
+    padding: 17px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    box-shadow: 0 3px 18px rgba(0,0,0,.05);
+    position: relative;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.logo span {
+    color: var(--green);
+}
+
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #103b42, #12615f);
+    padding: 75px 8%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "CONTACT";
+    position: absolute;
+    right: -20px;
+    bottom: -55px;
+    font-size: clamp(100px, 17vw, 230px);
+    font-weight: 800;
+    color: rgba(255,255,255,.035);
+    font-family: 'Manrope', sans-serif;
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+}
+
+.hero small {
+    color: #80d5bd;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    color: white;
+    line-height: 1.2;
+    margin: 17px 0;
+}
+
+.hero h1 span {
+    color: #80d5bd;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #d6e9e5;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* CONTACT MAIN */
+
+.contact-section {
+    padding: 90px 8%;
+    background: var(--light);
+}
+
+.contact-container {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 75px;
+    align-items: start;
+}
+
+
+/* LEFT CONTENT */
+
+.contact-info {
+    padding-top: 20px;
+}
+
+.section-label {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.contact-info h2 {
+    font-size: clamp(32px, 4vw, 45px);
+    color: var(--heading);
+    line-height: 1.25;
+    margin: 18px 0;
+}
+
+.contact-info h2 span {
+    color: var(--green);
+}
+
+.contact-info > p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 40px;
+}
+
+
+/* CONTACT DETAILS */
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.detail-icon {
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e2f2ed;
+    border-radius: 50%;
+    transition: .35s;
+}
+
+.detail-item:hover .detail-icon {
+    background: var(--primary);
+    transform: translateY(-4px);
+}
+
+.detail-icon img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.detail-item:hover .detail-icon img {
+    filter: brightness(0) invert(1);
+}
+
+.detail-text h3 {
+    font-size: 16px;
+    color: var(--heading);
+    margin-bottom: 7px;
+}
+
+.detail-text p,
+.detail-text a {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.8;
+    word-break: break-word;
+}
+
+.detail-text a:hover {
+    color: var(--green);
+}
+
+
+/* CONTACT FORM */
+
+.form-area {
+    background: white;
+    padding: 45px;
+    border-radius: 8px;
+    box-shadow: 0 15px 50px rgba(20,64,66,.07);
+}
+
+.form-area h2 {
+    font-size: 29px;
+    color: var(--heading);
+    margin-bottom: 10px;
+}
+
+.form-area > p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--heading);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid var(--border);
+    background: #fbfdfc;
+    border-radius: 4px;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--heading);
+    transition: .3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--green);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(39,161,138,.08);
+}
+
+.form-group textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9aa9a7;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: .35s;
+}
+
+.submit-btn:hover {
+    background: var(--green);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(39,161,138,.2);
+}
+
+
+/* FORM NOTE */
+
+.form-note {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #82928f;
+    text-align: center;
+    line-height: 1.7;
+}
+
+
+/* BOTTOM STRIP */
+
+.bottom-strip {
+    padding: 55px 8%;
+    background: white;
+    text-align: center;
+}
+
+.bottom-strip h2 {
+    color: var(--heading);
+    font-size: clamp(25px, 3.5vw, 36px);
+    margin-bottom: 12px;
+}
+
+.bottom-strip p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #104f4e;
+    color: #e0efeb;
+    padding: 50px 8% 20px;
+}
+
+.footer-content {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 50px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-bottom {
+    max-width: 1250px;
+    margin: 35px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    text-align: center;
+    font-size: 12px;
+}
+
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* TABLET */
+
+@media(max-width: 950px) {
+
+    .contact-container {
+        gap: 35px;
+    }
+
+    .form-area {
+        padding: 30px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+
+    header {
+        padding: 15px 6%;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .contact-section {
+        padding: 60px 6%;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .contact-info {
+        padding-top: 0;
+    }
+
+    .contact-info h2 {
+        font-size: 36px;
+    }
+
+    .contact-details {
+        gap: 25px;
+    }
+
+    .form-area {
+        padding: 28px 22px;
+    }
+
+    .form-area h2 {
+        font-size: 25px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    footer {
+        padding: 45px 6% 20px;
+    }
+
+}
+
+@media(max-width: 380px) {
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .form-area {
+        padding: 22px 16px;
+    }
+
+    .detail-item {
+        gap: 13px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+    <a href="index.html" class="logo">
+        Clinch<span>Soft</span>
+    </a>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <small>LET'S CONNECT</small>
+
+        <h1>Get In <span>Touch.</span></h1>
+
+        <p>
+            Get in touch with us for innovative digital marketing
+            solutions, including SEO, social media, content creation,
+            and ad campaigns!
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section">
+
+    <div class="contact-container">
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info reveal">
+
+            <span class="section-label">CONTACT US</span>
+
+            <h2>
+                Let's Start A
+                <span>Conversation.</span>
+            </h2>
+
+            <p>
+                Have a project in mind or looking for digital marketing
+                solutions? Connect with our team. We would love to
+                hear from you and help your business grow.
+            </p>
+
+
+            <div class="contact-details">
+
+
+                <!-- PHONE -->
+
+                <div class="detail-item">
+
+                    <div class="detail-icon">
+                        <img src="https://www.clinchsoft.com/assets/img/icons/phone-sm.png"
+                             alt="Phone">
+                    </div>
+
+                    <div class="detail-text">
+                        <h3>Call Us</h3>
+
+                        <a href="tel:+918149842202">
+                            +91 81498 42202
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <!-- ADDRESS -->
+
+                <div class="detail-item">
+
+                    <div class="detail-icon">
+                        <img src="https://www.clinchsoft.com/assets/img/icons/map-sm.png"
+                             alt="Location">
+                    </div>
+
+                    <div class="detail-text">
+                        <h3>Our Office</h3>
+
+                        <a href="https://maps.app.goo.gl/hqtVCXKvyKaB2twa8"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            Office no. 227 & 228, 2nd floor,
+                            A wing, Gera Imperium Gateway,
+                            near Bhosari metro station,
+                            Kasarwadi, Pune, Maharashtra 411034
+
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="detail-item">
+
+                    <div class="detail-icon">
+                        <img src="https://www.clinchsoft.com/assets/img/icons/rocket-sm.png"
+                             alt="Email">
+                    </div>
+
+                    <div class="detail-text">
+                        <h3>Email Us</h3>
+
+                        <a href="mailto:info@clinchsoft.com">
+                            info@clinchsoft.com
+                        </a>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="form-area reveal">
+
+            <h2>Send Us A Message</h2>
+
+            <p>
+                Fill in the details below and tell us how we can
+                help you.
+            </p>
+
+
+            <form id="contactForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="name">Your Name *</label>
+
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               placeholder="Enter your full name"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address *</label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="phone">Phone Number *</label>
+
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="Enter your phone number"
+                               pattern="[0-9+\-\s]{10,15}"
+                               required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="subject">Subject *</label>
+
+                        <select id="subject" name="subject" required>
+
+                            <option value="">Select a service</option>
+
+                            <option value="360 Degree Digital Marketing">
+                                360° Digital Marketing
+                            </option>
+
+                            <option value="SEO Optimization">
+                                SEO Optimization
+                            </option>
+
+                            <option value="Social Media Marketing">
+                                Social Media Marketing
+                            </option>
+
+                            <option value="Web Development">
+                                Web Development
+                            </option>
+
+                            <option value="Google Ads">
+                                Google Ads
+                            </option>
+
+                            <option value="Lead Generation">
+                                Lead Generation
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Your Message *</label>
+
+                    <textarea id="message"
+                              name="message"
+                              placeholder="Tell us about your project..."
+                              required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+                    SEND MESSAGE →
+                </button>
+
+                <p class="form-note">
+                    Your details will be used to prepare an email
+                    addressed to ClinchSoft.
+                </p>
+
+            </form>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- BOTTOM SECTION -->
+
+<section class="bottom-strip reveal">
+
+    <h2>Let's Build Something Great Together.</h2>
+
+    <p>
+        Your business deserves the right digital strategy.
+        Let's take the next step together.
+    </p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>About ClinchSoft</h3>
+
+            <p>
+                ClinchSoft is a digital marketing service,
+                a strategic digital firm in Pune, helping brands
+                and businesses achieve their goals.
+            </p>
+        </div>
+
+
+        <div>
+            <h3>Our Services</h3>
+
+            <p>
+                360° Digital Marketing<br>
+                SEO Optimization<br>
+                Social Media Marketing<br>
+                Web Development<br>
+                Google Ads<br>
+                Lead Generation
+            </p>
+        </div>
+
+
+        <div>
+            <h3>Contact Us</h3>
+
+            <p>
+                +91 81498 42202<br>
+                info@clinchsoft.com<br>
+                Pune, Maharashtra
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        Copyright © 2026 All Rights Reserved by ClinchSoft
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+/* CONTACT FORM */
+
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (!contactForm.checkValidity()) {
+        contactForm.reportValidity();
+        return;
+    }
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const subject = document.getElementById("subject").value;
+    const message = document.getElementById("message").value.trim();
+
+    const emailSubject = encodeURIComponent(
+        "Website Enquiry - " + subject
+    );
+
+    const emailBody = encodeURIComponent(
+        "Name: " + name +
+        "\nEmail: " + email +
+        "\nPhone: " + phone +
+        "\nService: " + subject +
+        "\n\nMessage:\n" + message
+    );
+
+    const mailtoLink =
+        "mailto:info@clinchsoft.com" +
+        "?subject=" + emailSubject +
+        "&body=" + emailBody;
+
+    window.location.href = mailtoLink;
+
+});
+
+
+/* SCROLL ANIMATION */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(function(entries) {
+
+    entries.forEach(function(entry) {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("show");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+revealElements.forEach(function(element) {
+    observer.observe(element);
+});
+
+</script>
+
+</body>
+</html>

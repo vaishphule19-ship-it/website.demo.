@@ -1,0 +1,1390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>360° Digital Marketing | ClinchSoft</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* ==============================
+   CLINCHSOFT 360° MARKETING PAGE
+   Theme: Teal | Navy | Green | White
+================================= */
+
+:root {
+    --primary: #12615f;
+    --primary-dark: #0c4d4c;
+    --primary-light: #e8f5f2;
+    --navy: #153b48;
+    --green: #27a18a;
+    --orange: #f28b35;
+    --text: #53666c;
+    --heading: #183d46;
+    --light: #f5f9f8;
+    --white: #ffffff;
+    --border: #e5eeeb;
+    --shadow: 0 15px 40px rgba(20,64,66,0.09);
+    --transition: .35s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--heading);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1180px, 90%);
+    margin: auto;
+}
+
+/* ================= NAVBAR ================= */
+
+.header {
+    width: 100%;
+    background: rgba(255,255,255,.96);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px rgba(0,0,0,.05);
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo img {
+    width: 175px;
+    height: auto;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    transition: var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--green);
+}
+
+.nav-btn {
+    padding: 13px 24px;
+    background: var(--primary);
+    color: white !important;
+    border-radius: 7px;
+    transition: var(--transition);
+}
+
+.nav-btn:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-size: 29px;
+    cursor: pointer;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    position: relative;
+    padding: 105px 0 95px;
+    background:
+        radial-gradient(circle at 90% 15%, rgba(39,161,138,.13), transparent 28%),
+        radial-gradient(circle at 5% 90%, rgba(18,97,95,.10), transparent 30%),
+        linear-gradient(135deg, #f5faf8, #ffffff 60%, #eaf6f2);
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border: 55px solid rgba(39,161,138,.06);
+    border-radius: 50%;
+    right: -120px;
+    top: -130px;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-label {
+    display: inline-block;
+    color: var(--primary);
+    background: #e4f4ef;
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 65px);
+    font-weight: 800;
+    line-height: 1.17;
+    margin-bottom: 25px;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero p {
+    max-width: 760px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: var(--text);
+}
+
+.hero-line {
+    width: 75px;
+    height: 5px;
+    background: var(--green);
+    border-radius: 10px;
+    margin: 30px auto 0;
+}
+
+/* ================= COMMON SECTION ================= */
+
+.section {
+    padding: 95px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 55px;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--green);
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 43px);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 span {
+    color: var(--green);
+}
+
+.section-heading p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ================= INTRO SECTION ================= */
+
+.intro-section {
+    background: var(--white);
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.intro-content h2 {
+    font-size: clamp(29px, 4vw, 42px);
+    line-height: 1.3;
+    margin-bottom: 25px;
+    font-weight: 800;
+}
+
+.intro-content h2 span {
+    color: var(--green);
+}
+
+.intro-content p {
+    font-size: 16px;
+    line-height: 1.95;
+    margin-bottom: 19px;
+    text-align: justify;
+}
+
+.intro-content .highlight-text {
+    color: var(--primary);
+    font-weight: 800;
+    padding-left: 17px;
+    border-left: 4px solid var(--green);
+    margin-top: 25px;
+}
+
+.image-frame {
+    position: relative;
+    padding: 15px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #d9f0e8, #edf7f4);
+}
+
+.image-frame::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: var(--green);
+    opacity: .15;
+    border-radius: 50%;
+    top: -25px;
+    right: -25px;
+}
+
+.section-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+    background: #e5f2ee;
+}
+
+/* ================= COMPONENTS SECTION ================= */
+
+.components-section {
+    background: var(--light);
+    position: relative;
+}
+
+.components-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.component-item {
+    background: transparent;
+    padding: 25px 15px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    transition: var(--transition);
+}
+
+.component-item:hover {
+    transform: translateY(-5px);
+    border-bottom-color: var(--green);
+}
+
+.component-number {
+    flex-shrink: 0;
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-family: 'Manrope', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    transition: var(--transition);
+}
+
+.component-item:hover .component-number {
+    background: var(--primary);
+    color: white;
+    transform: rotate(-8deg);
+}
+
+.component-text h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.component-text p {
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.component-text a {
+    color: var(--primary);
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+.component-image-wrap {
+    margin-top: 60px;
+    padding: 15px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.component-image-wrap img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 13px;
+    background: #e5f2ee;
+}
+
+/* ================= CLINCHSOFT SECTION ================= */
+
+.clinchsoft-section {
+    background: white;
+}
+
+.clinchsoft-intro {
+    max-width: 900px;
+    text-align: center;
+    margin: 0 auto 50px;
+}
+
+.clinchsoft-intro p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.benefits-list {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px 40px;
+}
+
+.benefit {
+    display: flex;
+    gap: 16px;
+    padding: 20px 5px;
+    border-bottom: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.benefit:hover {
+    transform: translateX(7px);
+    border-bottom-color: var(--green);
+}
+
+.benefit-icon {
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.benefit p {
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.benefit strong {
+    display: block;
+    font-size: 17px;
+    color: var(--heading);
+    margin-bottom: 7px;
+}
+
+.clinchsoft-image {
+    margin: 65px auto 0;
+    max-width: 1000px;
+    padding: 14px;
+    background: linear-gradient(135deg, #d9f0e8, #f1f8f5);
+    border-radius: 22px;
+}
+
+.clinchsoft-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 14px;
+    background: #e5f2ee;
+}
+
+.conclusion {
+    max-width: 900px;
+    text-align: center;
+    margin: 50px auto 0;
+}
+
+.conclusion p {
+    font-size: 16px;
+    line-height: 1.95;
+    margin-bottom: 22px;
+}
+
+.conclusion strong {
+    color: var(--primary);
+}
+
+/* ================= CTA ================= */
+
+.cta-section {
+    padding: 75px 0;
+    background: linear-gradient(120deg, var(--navy), var(--primary));
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-section::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 45px solid rgba(255,255,255,.06);
+    border-radius: 50%;
+    right: -100px;
+    top: -120px;
+}
+
+.cta-content {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.cta-content h2 {
+    color: white;
+    font-size: clamp(27px, 4vw, 40px);
+    margin-bottom: 25px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: white;
+    color: var(--primary);
+    padding: 15px 32px;
+    border-radius: 7px;
+    font-weight: 800;
+    transition: var(--transition);
+}
+
+.cta-btn:hover {
+    background: var(--green);
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: #102f39;
+    padding: 28px 0;
+    text-align: center;
+    color: rgba(255,255,255,.75);
+    font-size: 14px;
+}
+
+.footer a {
+    color: white;
+    font-weight: 700;
+}
+
+/* ================= BACK TO TOP ================= */
+
+.back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: var(--transition);
+    box-shadow: 0 5px 20px rgba(0,0,0,.15);
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--green);
+}
+
+/* ================= ANIMATIONS ================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .intro-grid {
+        gap: 35px;
+    }
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .section-image {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 6% 20px;
+        box-shadow: 0 15px 20px rgba(0,0,0,.08);
+        display: none;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links li {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 15px 5px;
+    }
+
+    .nav-btn {
+        display: inline-block !important;
+        width: fit-content;
+        margin-top: 10px;
+        padding: 12px 22px !important;
+    }
+
+    .hero {
+        padding: 75px 0;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .intro-content {
+        text-align: center;
+    }
+
+    .intro-content p {
+        text-align: left;
+    }
+
+    .image-frame {
+        max-width: 600px;
+        margin: auto;
+        width: 100%;
+    }
+
+    .section-image {
+        height: 320px;
+    }
+
+    .components-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .component-image-wrap img {
+        height: 300px;
+    }
+
+    .benefits-list {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .clinchsoft-image img {
+        height: 300px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 91%;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-label {
+        font-size: 11px;
+        padding: 9px 16px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .intro-content h2 {
+        font-size: 29px;
+    }
+
+    .intro-content p {
+        font-size: 14px;
+    }
+
+    .section-image {
+        height: 250px;
+    }
+
+    .component-item {
+        gap: 13px;
+        padding: 20px 0;
+    }
+
+    .component-number {
+        width: 43px;
+        height: 43px;
+        font-size: 16px;
+        border-radius: 12px;
+    }
+
+    .component-text h3 {
+        font-size: 17px;
+    }
+
+    .component-text p {
+        font-size: 14px;
+    }
+
+    .component-image-wrap img {
+        height: 230px;
+    }
+
+    .benefit {
+        gap: 12px;
+    }
+
+    .benefit p {
+        font-size: 14px;
+    }
+
+    .benefit strong {
+        font-size: 16px;
+    }
+
+    .clinchsoft-image img {
+        height: 230px;
+    }
+
+    .conclusion p {
+        font-size: 14px;
+    }
+
+    .cta-section {
+        padding: 60px 0;
+    }
+
+    .cta-btn {
+        padding: 13px 23px;
+        font-size: 14px;
+    }
+
+    .back-to-top {
+        right: 15px;
+        bottom: 15px;
+        width: 40px;
+        height: 40px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="ClinchSoft Logo">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html">About Us</a></li>
+
+            <li>
+                <a href="360-degree-marketing.html" class="active">Our Services</a>
+            </li>
+
+            <li><a href="index.html#case-study-section">Case Study</a></li>
+
+            <li><a href="index.html#contact" class="nav-btn">Get Quote</a></li>
+
+        </ul>
+
+    </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content reveal">
+
+            <span class="hero-label">CLINCHSOFT DIGITAL SOLUTIONS</span>
+
+            <h1>
+                360° <span>Digital Marketing</span>
+            </h1>
+
+            <p>
+                Transform your online presence with a complete 360<sup>0</sup>-degree digital marketing strategy designed to connect your brand with the right audience and drive business growth.
+            </p>
+
+            <div class="hero-line"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SECTION 1 ================= -->
+
+<section class="section intro-section">
+
+    <div class="container">
+
+        <div class="intro-grid">
+
+            <div class="intro-content reveal">
+
+                <span class="section-tag">Complete Digital Growth</span>
+
+                <h2>
+                    What is <span>360° Digital Marketing?</span>
+                </h2>
+
+                <p>
+                    <strong>360<sup>0</sup>-degree digital marketing is a comprehensive approach that covers all aspects of online marketing across various channels and platforms. It involves integrating multiple marketing strategies and tactics.</strong>
+                </p>
+
+                <p>
+                    <strong>In 360<sup>0</sup>-degree digital marketing, businesses leverage a combination of techniques such as search engine optimization (SEO), social media marketing, content marketing, email marketing, paid advertising, influencer marketing, and more. The goal is to reach and engage with target audiences across different online platforms, devices, and channels.By utilizing a 360<sup>0</sup>-degree digital marketing strategy, businesses can maximize their online presence, increase brand visibility, attract and retain customers, and ultimately drive business growth.</strong>
+                </p>
+
+                <p class="highlight-text">
+                    <strong>At ClinchSoft, we believe in providing a complete 360<sup>0</sup>-degree digital marketing solution tailored to your specific business needs.</strong>
+                </p>
+
+            </div>
+
+            <div class="image-frame reveal">
+
+                <!-- Add your first image here -->
+
+                <img
+                    src="images/360-digital-marketing.jpg"
+                    alt="360 Degree Digital Marketing"
+                    class="section-image"
+                >
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SECTION 2 ================= -->
+
+<section class="section components-section">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-tag">Our Marketing Approach</span>
+
+            <h2>
+                The Key Components of <span>360<sup>0</sup>-Degree Digital Marketing</span>
+            </h2>
+
+            <p>
+                A complete digital marketing strategy combines multiple online channels to create a strong and effective online presence.
+            </p>
+
+        </div>
+
+
+        <div class="components-grid">
+
+            <div class="component-item reveal">
+
+                <div class="component-number">01</div>
+
+                <div class="component-text">
+
+                    <h3>Search Engine Optimization (SEO)</h3>
+
+                    <p>
+                        <strong>Search Engine Optimization (SEO): Optimizing websites and content to improve visibility in search engine results, increase organic traffic, and enhance the user experience.</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="component-item reveal">
+
+                <div class="component-number">02</div>
+
+                <div class="component-text">
+
+                    <h3>Social Media Marketing</h3>
+
+                    <p>
+                        <strong>Social Media Marketing: Leveraging social media platforms to build brand awareness, engage with the audience, share valuable content, and drive website traffic.</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="component-item reveal">
+
+                <div class="component-number">03</div>
+
+                <div class="component-text">
+
+                    <h3>Content Marketing</h3>
+
+                    <p>
+                        <strong>Content Marketing: Creating and distributing relevant and valuable content to attract and retain customers, establish thought leadership, and drive conversions.</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="component-item reveal">
+
+                <div class="component-number">04</div>
+
+                <div class="component-text">
+
+                    <h3>Email Marketing</h3>
+
+                    <p>
+                        <strong>Email Marketing: Utilizing targeted email campaigns to nurture leads, build relationships, and drive conversions.</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="component-item reveal">
+
+                <div class="component-number">05</div>
+
+                <div class="component-text">
+
+                    <h3>Paid Advertising</h3>
+
+                    <p>
+                        <strong>Paid Advertising: Running targeted online advertisements through platforms like <a href="https://www.clinchsoft.com/google-ads-agency-pune.html">Google Ads</a> , social media ads, and display networks to reach specific audiences and drive immediate results.</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="component-item reveal">
+
+                <div class="component-number">06</div>
+
+                <div class="component-text">
+
+                    <h3>Influencer Marketing</h3>
+
+                    <p>
+                        <strong>Influencer Marketing: Collaborating with influential individuals or online personalities to promote products or services and reach their dedicated audience.</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="component-image-wrap reveal">
+
+            <!-- Add your second image here -->
+
+            <img
+                src="images/keys-digital-marketing.jpg"
+                alt="Key Components of 360 Degree Digital Marketing"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SECTION 3 ================= -->
+
+<section class="section clinchsoft-section">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-tag">Why Choose ClinchSoft</span>
+
+            <h2>
+                How Clinchsoft is Helpful for <span>360<sup>0</sup> Degree Digital Marketing?</span>
+            </h2>
+
+        </div>
+
+
+        <div class="clinchsoft-intro reveal">
+
+            <p>
+                <strong>Clinchsoft is a digital marketing agency that offers comprehensive services to support businesses in implementing a 360<sup>0</sup> -degree digital marketing strategy. Here are some points highlighting how Clinchsoft can be helpful in this regard:</strong>
+            </p>
+
+        </div>
+
+
+        <div class="benefits-list">
+
+            <div class="benefit reveal">
+
+                <div class="benefit-icon">✓</div>
+
+                <p>
+                    <strong>Expertise Across Multiple Channels:</strong>
+                    Clinchsoft has expertise in various aspects of digital marketing, including search engine optimization (SEO), social media marketing, content marketing, email marketing, paid advertising, and more.
+                </p>
+
+            </div>
+
+
+            <div class="benefit reveal">
+
+                <div class="benefit-icon">✓</div>
+
+                <p>
+                    <strong>Tailored Strategies:</strong>
+                    Clinchsoft understands that each business is unique and requires a customized approach. They work closely with clients to understand their specific goals, target audience, and industry dynamics. Based on this understanding, they develop tailored strategies that encompass various marketing channels, ensuring a comprehensive approach.
+                </p>
+
+            </div>
+
+
+            <div class="benefit reveal">
+
+                <div class="benefit-icon">✓</div>
+
+                <p>
+                    <strong>Integrated Campaign Management:</strong>
+                    Clinchsoft can manage and coordinate multiple marketing campaigns across different channels
+                </p>
+
+            </div>
+
+
+            <div class="benefit reveal">
+
+                <div class="benefit-icon">✓</div>
+
+                <p>
+                    <strong>Content Creation and Management:</strong>
+                    Clinchsoft has expertise in creating engaging and relevant content that resonates with the target audience.
+                </p>
+
+            </div>
+
+
+            <div class="benefit reveal">
+
+                <div class="benefit-icon">✓</div>
+
+                <p>
+                    <strong>Monitoring and Reporting:</strong>
+                    Clinchsoft provides regular monitoring and reporting of campaign performance.They offer insights into key metrics, such as website traffic, engagement, conversions, and ROI.
+                </p>
+
+            </div>
+
+
+            <div class="benefit reveal">
+
+                <div class="benefit-icon">✓</div>
+
+                <p>
+                    <strong>Ongoing Optimization:</strong>
+                    Clinchsoft continuously monitors and optimizes marketing campaigns to ensure they are delivering the desired results.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="clinchsoft-image reveal">
+
+            <!-- Add your third image here -->
+
+            <img
+                src="images/360-digital-marketing.-2.jpg"
+                alt="ClinchSoft 360 Degree Digital Marketing Services"
+            >
+
+        </div>
+
+
+        <div class="conclusion reveal">
+
+            <p>
+                <strong>By partnering with Clinchsoft for 360<sup>0</sup>-degree digital marketing, businesses can benefit from their expertise, comprehensive approach, tailored strategies, and data-driven decision making. Clinchsoft can help businesses leverage the power of multiple marketing channels and deliver impactful campaigns that drive brand visibility, customer engagement, and business growth.</strong>
+            </p>
+
+            <p>
+                <strong>Contact us today to start your journey towards online success</strong>.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta-section">
+
+    <div class="container">
+
+        <div class="cta-content reveal">
+
+            <h2>Ready to Grow Your Business Online?</h2>
+
+            <a href="contact-page.html" class="cta-btn">
+                Contact Us Today →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+            © 2026 <a href="index.html">ClinchSoft</a>. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    ↑
+</button>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+/* MOBILE MENU */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+
+    navLinks.classList.toggle("show");
+
+    const isOpen = navLinks.classList.contains("show");
+
+    menuToggle.innerHTML = isOpen ? "✕" : "☰";
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+
+/* CLOSE MENU AFTER CLICK */
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("show");
+
+        menuToggle.innerHTML = "☰";
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+
+/* SCROLL REVEAL ANIMATION */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(function(entries, observer) {
+
+    entries.forEach(function(entry) {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("active");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+revealElements.forEach(function(element) {
+
+    observer.observe(element);
+
+});
+
+
+/* BACK TO TOP */
+
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function() {
+
+    if (window.scrollY > 350) {
+
+        backToTop.classList.add("show");
+
+    } else {
+
+        backToTop.classList.remove("show");
+
+    }
+
+});
+
+backToTop.addEventListener("click", function() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
+
+</script>
+
+</body>
+</html>

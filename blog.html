@@ -1,0 +1,718 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blogs | ClinchSoft</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #12615f;
+    --green: #27a18a;
+    --dark: #153b48;
+    --heading: #183d46;
+    --text: #53666c;
+    --light: #f5f9f8;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Manrope', sans-serif;
+}
+
+
+/* HEADER */
+
+header {
+    padding: 17px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-shadow: 0 3px 15px rgba(0,0,0,.05);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.logo span {
+    color: var(--green);
+}
+
+
+/* HERO */
+
+.hero {
+    background: var(--primary);
+    padding: 85px 8%;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "BLOG";
+    position: absolute;
+    right: 3%;
+    bottom: -75px;
+    font-size: 210px;
+    font-weight: 800;
+    color: rgba(255,255,255,.05);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero small {
+    color: #80d5bd;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 75px);
+    line-height: 1.15;
+    margin: 18px 0;
+    color: white;
+}
+
+.hero h1 span {
+    color: #80d5bd;
+}
+
+.hero p {
+    max-width: 620px;
+    line-height: 1.9;
+    font-size: 15px;
+    color: #e0efeb;
+}
+
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 75px 7% 55px;
+}
+
+.intro small {
+    color: var(--green);
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.intro h2 {
+    color: var(--heading);
+    font-size: clamp(30px, 4vw, 43px);
+    margin: 15px 0;
+}
+
+.intro p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.line {
+    width: 65px;
+    height: 4px;
+    background: var(--green);
+    margin: 22px auto;
+}
+
+
+/* FEATURED BLOG */
+
+.featured {
+    padding: 35px 8% 90px;
+}
+
+.featured-inner {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.featured-image {
+    height: 430px;
+    overflow: hidden;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.featured-image:hover img {
+    transform: scale(1.05);
+}
+
+.date {
+    color: #ed853a;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.featured-content h2 {
+    color: var(--heading);
+    font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.35;
+    margin-bottom: 20px;
+}
+
+.featured-content p {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* OTHER BLOGS */
+
+.articles {
+    background: var(--light);
+    padding: 85px 8%;
+}
+
+.articles-title {
+    max-width: 1250px;
+    margin: auto auto 40px;
+}
+
+.articles-title small {
+    color: var(--green);
+    letter-spacing: 3px;
+    font-weight: 800;
+}
+
+.articles-title h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    color: var(--heading);
+    margin-top: 12px;
+}
+
+.article-list {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.article {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+    padding: 45px 0;
+    border-bottom: 1px solid #dce9e5;
+}
+
+.article:last-child {
+    border: none;
+}
+
+.article:nth-child(even) .article-image {
+    order: 2;
+}
+
+.article:nth-child(even) .article-content {
+    order: 1;
+}
+
+.article-image {
+    height: 310px;
+    overflow: hidden;
+}
+
+.article-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s;
+}
+
+.article-image:hover img {
+    transform: scale(1.06);
+}
+
+.number {
+    color: rgba(18,97,95,.18);
+    font-size: 45px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.category {
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.article-content h3 {
+    color: var(--heading);
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.4;
+    margin: 13px 0;
+}
+
+.article-content p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #104f4e;
+    color: #e0efeb;
+    padding: 55px 8% 20px;
+}
+
+.footer-content {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 50px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+footer p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,.15);
+    margin-top: 35px;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .featured-inner {
+        gap: 30px;
+    }
+
+    .featured-image {
+        height: 330px;
+    }
+
+    .article {
+        gap: 30px;
+    }
+
+    .article-image {
+        height: 250px;
+    }
+}
+
+@media(max-width: 650px) {
+    header {
+        padding: 15px 6%;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero::after {
+        font-size: 120px;
+        bottom: -30px;
+    }
+
+    .intro {
+        padding: 55px 6% 35px;
+    }
+
+    .featured {
+        padding: 25px 6% 60px;
+    }
+
+    .featured-inner {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .featured-image {
+        height: 260px;
+    }
+
+    .featured-content h2 {
+        font-size: 29px;
+    }
+
+    .articles {
+        padding: 60px 6%;
+    }
+
+    .article {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 35px 0;
+    }
+
+    .article:nth-child(even) .article-image,
+    .article:nth-child(even) .article-content {
+        order: initial;
+    }
+
+    .article-image {
+        height: 240px;
+    }
+
+    .article-content h3 {
+        font-size: 26px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    footer {
+        padding: 45px 6% 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Clinch<span>Soft</span></div>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="hero-content">
+        <small>INSIGHTS • IDEAS • INNOVATION</small>
+
+        <h1>Our <span>Blogs.</span></h1>
+
+        <p>
+            Discover the latest digital marketing trends,
+            expert insights and strategies that help businesses
+            grow in the digital world.
+        </p>
+    </div>
+</section>
+
+
+<!-- INTRO -->
+
+<section class="intro reveal">
+    <small>THE CLINCHSOFT JOURNAL</small>
+
+    <h2>Ideas. Knowledge. Growth.</h2>
+
+    <p>
+        Explore our collection of articles covering digital marketing,
+        social media, SEO and the latest industry developments.
+    </p>
+
+    <div class="line"></div>
+</section>
+
+
+<!-- FEATURED BLOG -->
+
+<section class="featured reveal">
+    <div class="featured-inner">
+
+        <div class="featured-image">
+            <img src="images/poster1.jpg"
+                 alt="Future of Digital Marketing">
+        </div>
+
+        <div class="featured-content">
+
+            <div class="date">01 Nov 2023</div>
+
+            <h2>
+                The Future Of Digital Marketing:
+                360-Degree Strategies For 2023 And Beyond
+            </h2>
+
+            <p>
+                For organizations hoping to prosper in 2023 and beyond,
+                staying ahead of the curve in the rapidly changing world
+                of digital marketing is essential.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- OTHER BLOGS -->
+
+<section class="articles">
+
+    <div class="articles-title reveal">
+        <small>EXPLORE MORE</small>
+        <h2>Latest From Our Journal.</h2>
+    </div>
+
+    <div class="article-list">
+
+
+        <!-- BLOG 2 -->
+
+        <article class="article reveal">
+
+            <div class="article-image">
+                <img src="images/poster2.jpg"
+                     alt="Future of Social Media">
+            </div>
+
+            <div class="article-content">
+
+                <div class="number">02</div>
+
+                <span class="category">SOCIAL MEDIA</span>
+
+                <div class="date">12 Dec 2023</div>
+
+                <h3>
+                    The Future Of Social Media Trends
+                    To Watch In 2023
+                </h3>
+
+                <p>
+                    Social media has shaped the way we communicate,
+                    share information, and do business and has become
+                    an essential part of our lives. As 2023 approaches,
+                    the social media ecosystem is still changing quickly.
+                </p>
+
+            </div>
+        </article>
+
+
+        <!-- BLOG 3 -->
+
+        <article class="article reveal">
+
+            <div class="article-image">
+                <img src="images/poster3.jpg"
+                     alt="Digital Marketing Strategies">
+            </div>
+
+            <div class="article-content">
+
+                <div class="number">03</div>
+
+                <span class="category">DIGITAL MARKETING</span>
+
+                <div class="date">25 Jan 2025</div>
+
+                <h3>
+                    Most Effective Digital Marketing
+                    Strategies In 2023
+                </h3>
+
+                <p>
+                    For organizations hoping to succeed in today's
+                    fast changing digital environment, staying ahead
+                    of the curve is essential.
+                </p>
+
+            </div>
+        </article>
+
+
+        <!-- BLOG 4 -->
+
+        <article class="article reveal">
+
+            <div class="article-image">
+                <img src="images/poster1.jpg
+                "
+                     alt="On Page SEO">
+            </div>
+
+            <div class="article-content">
+
+                <div class="number">04</div>
+
+                <span class="category">SEO</span>
+
+                <div class="date">02 Feb 2025</div>
+
+                <h3>On-Page SEO For Beginner</h3>
+
+                <p>
+                    On-page SEO refers to the process of optimizing
+                    individual web pages to rank higher and earn more
+                    relevant traffic in search engines.
+                </p>
+
+            </div>
+        </article>
+
+
+        <!-- BLOG 5 -->
+
+        <article class="article reveal">
+
+            <div class="article-image">
+                <img src="images/poster2.jpg"
+                     alt="AI Social Media Marketing">
+            </div>
+
+            <div class="article-content">
+
+                <div class="number">05</div>
+
+                <span class="category">SOCIAL MEDIA & AI</span>
+
+                <div class="date">08 March 2025</div>
+
+                <h3>
+                    The Rise Of AI Social Media
+                    Marketing In 2025
+                </h3>
+
+                <p>
+                    Artificial intelligence (AI) is rapidly
+                    transforming the digital landscape, and
+                    social media marketing is no exception.
+                </p>
+
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h3>About ClinchSoft</h3>
+            <p>
+                ClinchSoft is a digital marketing service,
+                a strategic digital firm in Pune, helps brands
+                and services achieve their business goals.
+            </p>
+        </div>
+
+        <div>
+            <h3>Useful Links</h3>
+            <p>
+                <ul>
+                    <li><a href="360-degree-marketing.html">360<sup>0</sup>Digital marketing</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <li><a href="lead-generation.html">Lead Marketing</a></li>
+                    <li><a href="google-ads.html">Google Ads</a></li>
+                </ul>
+                
+              
+                
+            </p>
+        </div>
+
+        <div>
+            <h3>Contact Us</h3>
+            <p>
+                +91 81498 42202<br>
+                info@clinchsoft.com
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        Copyright © 2026 All Rights Reserved by ClinchSoft
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+const revealElements = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+revealElements.forEach(element => {
+    observer.observe(element);
+});
+</script>
+
+</body>
+</html>

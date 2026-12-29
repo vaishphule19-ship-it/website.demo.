@@ -1,0 +1,926 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Media Marketing Agency | ClinchSoft</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #12615f;
+    --primary-dark: #0c4d4c;
+    --primary-light: #e8f5f2;
+    --navy: #153b48;
+    --green: #27a18a;
+    --orange: #f28b35;
+    --text: #53666c;
+    --heading: #183d46;
+    --light: #f5f9f8;
+    --border: #e5eeeb;
+    --shadow: 0 12px 35px rgba(20,64,66,.09);
+    --radius: 18px;
+    --transition: .35s ease;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    overflow-x: hidden;
+    line-height: 1.75;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--heading);
+    line-height: 1.25;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* NAVBAR */
+
+.header {
+    width: 100%;
+    background: rgba(255,255,255,.97);
+    box-shadow: 0 3px 20px rgba(0,0,0,.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    min-height: 82px;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 170px;
+    height: auto;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    list-style: none;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links > li > a {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    transition: var(--transition);
+}
+
+.nav-links > li > a:hover {
+    color: var(--green);
+}
+
+/* DROPDOWN */
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 230px;
+    background: #fff;
+    box-shadow: var(--shadow);
+    border-radius: 12px;
+    padding: 12px 0;
+    list-style: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: var(--transition);
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 9px 18px;
+    font-size: 14px;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.dropdown-menu li a:hover {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+/* QUOTE BUTTON */
+
+.quote-btn {
+    background: var(--primary);
+    color: #fff !important;
+    padding: 11px 22px;
+    border-radius: 30px;
+    transition: var(--transition);
+}
+
+.quote-btn:hover {
+    background: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    font-size: 27px;
+    color: var(--primary);
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+/* HERO SECTION */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 100px 20px 95px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(39,161,138,.12), transparent 30%),
+        radial-gradient(circle at 90% 80%, rgba(18,97,95,.10), transparent 30%),
+        linear-gradient(135deg, #f5fbf9, #e8f5f2);
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(39,161,138,.08);
+}
+
+.hero::before {
+    width: 220px;
+    height: 220px;
+    top: -100px;
+    right: 8%;
+}
+
+.hero::after {
+    width: 160px;
+    height: 160px;
+    bottom: -80px;
+    left: 8%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 57px);
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero p {
+    max-width: 760px;
+    margin: auto;
+    font-size: 16px;
+    color: var(--text);
+}
+
+/* COMMON SECTION */
+
+.section {
+    padding: 85px 22px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section-label {
+    color: var(--green);
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: clamp(27px, 3.5vw, 39px);
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.section-title span {
+    color: var(--primary);
+}
+
+.section p {
+    font-size: 15.5px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.section strong {
+    color: var(--heading);
+    font-weight: 700;
+}
+
+/* INTRO SECTION */
+
+.intro-section {
+    background: #fff;
+}
+
+.intro-content {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.intro-content p {
+    max-width: 950px;
+    margin: 0 auto 20px;
+}
+
+/* BENEFITS SECTION */
+
+.benefits-section {
+    background: var(--light);
+}
+
+.section-layout {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.benefit-list {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.benefit-list li {
+    position: relative;
+    padding-left: 31px;
+    margin-bottom: 17px;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.benefit-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    text-align: center;
+    line-height: 21px;
+}
+
+/* TWO IMAGES ONE BELOW ANOTHER */
+
+.image-pair {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    align-items: center;
+    width: 100%;
+}
+
+.image-pair img {
+    width: 100%;
+    max-width: 420px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.image-pair img:first-child,
+.image-pair img:last-child {
+    transform: none;
+}
+
+.image-pair img:hover {
+    transform: scale(1.035);
+    box-shadow: 0 18px 40px rgba(20,64,66,.16);
+}
+
+/* CLINCHSOFT SERVICES SECTION */
+
+.services-section {
+    background: #fff;
+}
+
+.services-intro {
+    max-width: 950px;
+    margin-bottom: 28px;
+}
+
+.services-layout {
+    display: grid;
+    grid-template-columns: 1fr .85fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.services-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.services-list li {
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 17px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.services-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    line-height: 21px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* CTA SECTION */
+
+.cta-section {
+    padding: 70px 22px;
+    background: linear-gradient(120deg, var(--primary-dark), var(--navy));
+    text-align: center;
+}
+
+.cta-section h2 {
+    color: #fff;
+    font-size: clamp(27px, 4vw, 38px);
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    color: rgba(255,255,255,.82);
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: var(--primary);
+    font-weight: 800;
+    padding: 13px 30px;
+    border-radius: 30px;
+    transition: var(--transition);
+}
+
+.cta-btn:hover {
+    background: var(--green);
+    color: #fff;
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+
+.footer {
+    background: #102f3b;
+    color: rgba(255,255,255,.75);
+    text-align: center;
+    padding: 27px 15px;
+    font-size: 13px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        min-height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 15px 25px 25px;
+        box-shadow: 0 12px 20px rgba(0,0,0,.07);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .dropdown-menu {
+        position: static;
+        display: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        padding: 8px 0 0 15px;
+    }
+
+    .dropdown.open .dropdown-menu {
+        display: block;
+    }
+
+    .section-layout,
+    .services-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .image-pair {
+        max-width: 600px;
+        margin: 10px auto;
+    }
+
+    .image-pair img {
+        max-width: 500px;
+        height: 250px;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 10px 18px;
+    }
+
+    .logo {
+        width: 145px;
+    }
+
+    .hero {
+        padding: 75px 18px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 60px 18px;
+    }
+
+    .section p,
+    .benefit-list li,
+    .services-list li {
+        font-size: 14px;
+    }
+
+    .image-pair {
+        gap: 15px;
+    }
+
+    .image-pair img {
+        width: 100%;
+        max-width: 100%;
+        height: 200px;
+        border-radius: 11px;
+    }
+
+    .cta-section {
+        padding: 55px 18px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .image-pair img {
+        height: 170px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="header">
+    <nav class="navbar">
+
+        <a href="index.html">
+            <img src="images/logo.png" alt="ClinchSoft Logo" class="logo">
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+
+            <li class="dropdown" id="serviceDropdown">
+                <a href="javascript:void(0)" id="serviceToggle">Our Services ▾</a>
+
+                <ul class="dropdown-menu">
+                    <li><a href="360-degree-marketing.html">360° Digital Marketing</a></li>
+                    <li><a href="seo-optimization.html">SEO Optimization</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <!-- <li><a href="web-development.html">Web Development</a></li> -->
+                    <li><a href="google-ads.html">Google Ads</a></li>
+                </ul>
+            </li>
+
+            <li><a href="index.html#case-study-section">Case Study</a></li>
+            <li><a href="index.html#contact">Contact Us</a></li>
+            <li><a href="index.html#contact" class="quote-btn">Get Quote</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+    <div class="hero-content reveal">
+
+        <div class="eyebrow">ClinchSoft Digital Solutions</div>
+
+        <h1>Social Media <span>Marketing Agency</span></h1>
+
+        <p>
+            Build your brand, connect with your audience and grow your business
+            through effective social media marketing strategies.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SECTION 1: INTRODUCTION -->
+
+<section class="section intro-section">
+    <div class="container intro-content reveal">
+
+        <div class="section-label">Connect • Engage • Grow</div>
+
+        <h2 class="section-title">
+            <!-- Social Media <span>Marketing Agency</span> -->
+        </h2>
+
+        <p>
+            <strong>Social media marketing is a powerful digital marketing strategy that utilizes social media platforms to connect, engage, and build relationships with target audiences. It involves creating and sharing compelling content, running targeted advertising campaigns, and fostering community engagement to promote a brand, drive website traffic, increase brand awareness, generate leads, and ultimately achieve business objectives.</strong>
+        </p>
+
+        <p>
+            <strong>ClinchSoft is leading social media marketing agency in India. We are a leading company specializing in providing comprehensive solutions to enhance your brand's online presence and engagement through effective social media marketing strategies</strong>.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SECTION 2: BENEFITS -->
+
+<section class="section benefits-section">
+    <div class="container">
+
+        <div class="section-layout">
+
+            <div class="reveal">
+
+                <div class="section-label">Why Choose Social Media?</div>
+
+                <h2 class="section-title">
+                    Why Social Media Marketing <span>Is Beneficial?</span>
+                </h2>
+
+                <p>
+                    <strong>Social media marketing offers numerous benefits and can help businesses in several ways.Social media Marketing provides businesses with an effective means to connect with their target audience, build brand awareness, drive engagement, generate leads, and ultimately achieve their business goals in an increasingly digital and social world.Social media marketing offers numerous benefits and can help businesses in several ways.</strong>
+                </p>
+
+                <ul class="benefit-list">
+
+                    <li><strong>Increased Brand Awareness:</strong> Social media platforms provide a vast audience, allowing businesses to reach a wider demographic and increase brand visibility</li>
+
+                    <li><strong>Improved Customer Engagement:</strong> social media allows for direct interaction with customers, fostering engagement and building relationships.</li>
+
+                    <li><strong>Enhanced Audience Targeting:</strong> Social media platforms offer advanced targeting capabilities, allowing businesses to reach specific demographics, interests, and behaviors.</li>
+
+                    <li><strong>Increased Website Traffic:</strong> Social media marketing can drive traffic to a company's website through strategic posting of engaging content and sharing relevant links.</li>
+
+                    <li><strong>Lead Generation and Conversion:</strong> Social media platforms provide excellent opportunities for <a href="https://www.clinchsoft.com/lead-generation-company.html"><strong>lead generation</strong></a> , helping businesses attract potential customers and convert them into loyal clients.</li>
+
+                    <li><strong>Brand Loyalty and Advocacy:</strong> Building a strong social media presence enables businesses to cultivate brand loyalty and turn customers into brand advocates.</li>
+
+                    <li><strong>Competitive Edge:</strong> Social media marketing allows businesses to monitor their competitors, gain insights into industry trends, and stay ahead of the competition.</li>
+
+                    <li><strong>Cost-Effective Marketing:</strong> Social media marketing can be a cost-effective way to reach a large audience compared to traditional advertising channels.</li>
+
+                </ul>
+
+            </div>
+
+            <!-- TWO IMAGES SIDE BY SIDE -->
+
+            <div class="image-pair reveal">
+
+                <img src="images/social-media-marketing1.jpg"
+                     alt="Social Media Marketing Benefits Image 1"
+                     loading="lazy">
+
+                <img src="images/beneficial-social-media2.jpg"
+                     alt="Social Media Marketing Benefits Image 2"
+                     loading="lazy">
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SECTION 3: CLINCHSOFT SERVICES -->
+
+<section class="section services-section">
+    <div class="container">
+
+        <div class="services-intro reveal">
+
+            <div class="section-label">Our Expertise</div>
+
+            <h2 class="section-title">
+                How Clinchsoft is helpful for <span>Social Media Marketing?</span>
+            </h2>
+
+            <p>
+                <strong>Our comprehensive social media marketing services encompass various strategies and activities to maximize your brand's presence and engagement on popular social media platforms. Here are some key points highlighting the services we offer:</strong>
+            </p>
+
+        </div>
+
+        <div class="services-layout">
+
+            <div class="reveal">
+
+                <ul class="services-list">
+
+                    <li><strong>Social Media Strategy Development:</strong> We work closely with you to develop a tailored social media strategy aligned with your business goals and target audience</li>
+
+                    <li><strong>Profile Setup and Optimization:</strong> We assist in setting up and optimizing your social media profiles, ensuring they are visually appealing, fully filled out, and optimized with relevant keywords and information</li>
+
+                    <li><strong>Content Creation and Management:</strong> Our team of creative experts crafts compelling and engaging content specifically tailored to each social media platform</li>
+
+                    <li><strong>Community Management:</strong> We actively monitor and engage with your social media community, responding to comments, messages, and mentions promptly.</li>
+
+                    <li><strong>Advertising and Promotions:</strong> We utilize targeted advertising campaigns on social media platforms such as Facebook, Instagram, Twitter, and LinkedIn to expand your reach, drive website traffic, and generate leads.</li>
+
+                    <li><strong>Influencer Marketing:</strong> We identify and collaborate with relevant influencers or micro-influencers in your industry to amplify your brand's reach and increase exposure</li>
+
+                    <li><strong>Social Media Analytics and Reporting:</strong> We provide regular reports and analytics to track the performance of your social media campaigns.</li>
+
+                    <li><strong>Social Listening and Reputation Management:</strong> We actively monitor social media conversations and mentions related to your brand, products, or industry.</li>
+
+                </ul>
+
+            </div>
+
+            <!-- TWO IMAGES SIDE BY SIDE -->
+
+            <div class="image-pair reveal">
+
+                <img src="images/helpful-social-media-4.jpg"
+                     alt="ClinchSoft Social Media Services Image 1"
+                     loading="lazy">
+
+                <img src="images/helpfull-social-media-5.jpg"
+                     alt="ClinchSoft Social Media Services Image 2"
+                     loading="lazy">
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT CTA -->
+
+<section class="cta-section">
+    <div class="container reveal">
+
+        <h2>Grow Your Brand With ClinchSoft</h2>
+
+        <p>
+            Build stronger connections with your audience and take your
+            business to the next level with social media marketing.
+        </p>
+
+        <a href="index.html#contact" class="cta-btn">Contact Us</a>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+    <p>© 2026 ClinchSoft. All Rights Reserved.</p>
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// MOBILE MENU
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("active");
+    menuToggle.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+// MOBILE DROPDOWN
+
+const serviceDropdown = document.getElementById("serviceDropdown");
+const serviceToggle = document.getElementById("serviceToggle");
+
+serviceToggle.addEventListener("click", function (event) {
+    if (window.innerWidth <= 900) {
+        event.preventDefault();
+        serviceDropdown.classList.toggle("open");
+    }
+});
+
+// CLOSE MENU AFTER CLICK
+
+document.querySelectorAll(".nav-links a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        if (!link.id || link.id !== "serviceToggle") {
+            if (window.innerWidth <= 900) {
+                navLinks.classList.remove("active");
+                menuToggle.textContent = "☰";
+            }
+        }
+    });
+});
+
+// SCROLL REVEAL ANIMATION
+
+const revealElements = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+revealElements.forEach(function (element) {
+    observer.observe(element);
+});
+
+</script>
+
+</body>
+</html>
